@@ -1,0 +1,6 @@
+# Cho phép tất cả công cụ tìm kiếm (Google, Bing, Cốc Cốc...) quét toàn bộ trang web
+User-agent: *
+Allow: /
+
+# Khai báo đường dẫn Sơ đồ trang web (Sitemap)
+Sitemap: https://duyddt.github.io/goldenkinggardenandcoffee/sitemap.xml
